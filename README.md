@@ -17,7 +17,8 @@
   - `janken.circom` — 「コミットした番号の桁和 mod 3 = 手」のGroth16回路(Poseidon + 検査用数字の算式を回路内で再現)
   - `MyNumberJanken.sol` + `build/JankenVerifier.sol` — commit-reveal + ZK のオンチェーンゲーム
   - `oath.js` / `oath_multi.js` — XOR誓いの2者/N者MPCシミュレーション。番号を誰にも見せず `c = ⊕aᵢ` と手だけを公開
-  - `contract.js` — 契約締結層。JPKI署名(スタンドインECDSA)で「カードで計算した結果のみ提出する」契約を結び、契約ハッシュをコミットに紐付ける
+  - `contract.js` — 契約締結層。JPKI署名(スタンドインECDSA)で「計算結果が自分の本物の個人番号から正しく計算された」ことを誓約し、契約ハッシュをコミットに紐付ける
+  - `zkboo.js` — MPC-in-the-head(ZKBoo系)による**耐量子**ZK証明。SHA-256のみで構成。回路(124乗算ゲート)は「全桁0–9 ∧ 末尾=検査用数字 ∧ hand=桁和mod3」を証明。対話型、信頼する設定なし
 
 ## 動かし方
 
