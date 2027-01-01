@@ -17,6 +17,7 @@
   - `janken.circom` — 「コミットした番号の桁和 mod 3 = 手」のGroth16回路(Poseidon + 検査用数字の算式を回路内で再現)
   - `MyNumberJanken.sol` + `build/JankenVerifier.sol` — commit-reveal + ZK のオンチェーンゲーム
   - `oath.js` / `oath_multi.js` — XOR誓いの2者/N者MPCシミュレーション。番号を誰にも見せず `c = ⊕aᵢ` と手だけを公開
+  - `contract.js` — 契約締結層。JPKI署名(スタンドインECDSA)で「カードで計算した結果のみ提出する」契約を結び、契約ハッシュをコミットに紐付ける
 
 ## 動かし方
 
