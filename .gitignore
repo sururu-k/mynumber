@@ -1,0 +1,7 @@
+node_modules/
+zk/build/*.ptau
+zk/build/*.zkey
+zk/build/*.wtns
+zk/build/*.r1cs
+zk/build/*.sym
+zk/build/janken_js/
